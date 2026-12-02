@@ -74,3 +74,10 @@ body.ll-wide .ll-wrap{width:min(1060px,calc(100% - 48px))}
   .ll-links{gap:2px}
   .ll-links a{padding:8px 9px;font-size:10.5px;letter-spacing:.04em}
 }
+
+/* Related guides + trust strip (added 2 Dec 2026, indexing fix program) */
+.ll-related{margin:40px 0 8px;padding:20px 22px;border:1px solid var(--line,#e5e0d5);border-radius:14px;background:var(--card,#faf7f0)}
+.ll-related h2{margin:0 0 10px;font-size:19px}
+.ll-related ul{margin:0;padding-left:18px}
+.ll-related li{margin:6px 0}
+.ll-trust{max-width:760px;margin:14px 0 0;font-size:15px;color:var(--muted)}
