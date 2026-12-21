@@ -1,4 +1,31 @@
 {
+  "redirects": [
+    {
+      "source": "/blog/business-checking-vs-personal-checking.html",
+      "destination": "/blog/best-bank-account-for-freelancers.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-business-credit-cards-for-freelancers.html",
+      "destination": "/blog/how-to-build-business-credit-freelancer.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-track-business-expenses-freelancer.html",
+      "destination": "/blog/quarterly-estimated-taxes-for-freelancers.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-build-emergency-fund-freelancer.html",
+      "destination": "/blog/best-high-yield-savings-accounts.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-should-freelance-contract-include.html",
+      "destination": "/blog/what-to-do-when-client-wont-pay-freelancer.html",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "headers": [
